@@ -1,0 +1,45 @@
+{
+  "learning_rate": 3e-4,
+  "weight_decay": 1e-5,
+  "batch_size": 64,
+  "num_epochs": 30,
+  "hidden_dim": 256,
+  "num_heads": 8,
+  "dropout": 0.1,
+  "temporal_loss_weight": 0.3,
+  "reg_loss_weight": 0.1,
+  "grad_clip": 1.0,
+  "early_stopping_patience": 10,
+  "early_stopping_min_delta": 0.001,
+  "log_interval": 50,
+  "save_interval": 5,
+  "use_wandb": false,
+  "llm_model_name": "t5-small",
+  "freeze_llm": true,
+  "fusion_strategy": "cross_attention",
+  "use_temporal_attention": true,
+  "use_adaptive_fusion": false,
+  "tgn_layers": 2,
+  "fusion_layers": 2,
+  "data_dir": "/root/dyRec_LLM/data/processed",
+  "results_dir": "results",
+  "checkpoint_dir": "checkpoints",
+  "log_dir": "logs",
+  "datasets": {
+    "single_dataset": "Beauty",
+    "multi_datasets": [
+      "Toys_and_Games",
+      "Sports_and_Outdoors", 
+      "Musical_Instruments",
+      "Grocery_and_Gourmet_Food",
+      "Automotive",
+      "Health_and_Personal_Care"
+    ],
+    "combine_datasets": true,
+    "preprocessing": {
+      "max_seq_length": 128,
+      "min_interactions": 5,
+      "temporal_split_ratios": [0.7, 0.15, 0.15]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# 忽略data文件夹
+data/
+# Python缓存文件
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*$py.class
+
+# 日志文件
+logs/
+*.log
+
+# 模型检查点
+checkpoints/
+
+# 环境文件
+.env
+.venv
+env/
+venv/
+ENV/
+results/
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
